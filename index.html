@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Linkcard — Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" role="main" aria-label="Linkcard">
+    <section class="profile">
+      <div class="avatar"></div>
+      <div class="meta">
+        <h1 class="typo">Shiso Burger</h1>
+        <p>
+          <a class="typo" href="https://www.instagram.com/shisoburger.ch?igsh=MXhiMGFobWVzbjloNQ==">
+            @shisoburger.ch • instagram
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <nav class="links">
+      <a class="btn orange-btn" href="https://shisoburger.ch/menu/" target="_blank" rel="noopener">
+        Notre Menu Burger
+      </a>
+      <label class="btn secondary" for="cameraInput" id="cameraBtn">📸 Snap & Share</label>
+      <button id="uploadBtn" class="btn secondary">⬆️ Envoyer au restaurant</button>
+      <button id="saveBtn" class="btn secondary">💾 Enregistrer la photo</button>
+    </nav>
+
+    <input id="cameraInput" type="file" accept="image/*" capture="environment" />
+
+    <div id="previewArea" class="preview" hidden>
+      <div class="thumb" id="thumb">
+        <span style="color:white;color: white;font-size:12px; font-weight:600;">Aperçu</span>
+      </div>
+      <div class="info">
+        <div id="fileName" style="font-weight:600">Aucune sélection</div>
+        <div id="fileMeta" style="margin-top:6px;color:var(--muted);font-size:13px"></div>
+      </div>
+    </div>
+
+    <footer>
+      <span>powered by aya.stud.io</span>
+    </footer>
+  </main>
+
+  <div id="imageModal" class="modal" hidden>
+    <div class="modal-content">
+      <span id="closeModal" class="close" role="button" aria-label="Fermer">&times;</span>
+      <img id="modalImage" src="" alt="Photo en grand">
+
+      <button id="shareBtn" class="btn secondary icon-btn" aria-label="Partager la photo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" width="24" height="24" fill="none" stroke="currentColor" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="48" y="192" width="288" height="256" rx="24" ry="24"/>
+          <path d="M192 128v192"/>
+          <path d="M136 184l56-56 56 56"/>
+        </svg>
+        <span class="sr-only">Partager</span>
+      </button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
